@@ -5,6 +5,11 @@ build/
 dist/
 wheels/
 *.egg-info
+.ruff_cache
+.mypy_cache
+log.txt
+*log
 
 # Virtual environments
 .venv
+.env
